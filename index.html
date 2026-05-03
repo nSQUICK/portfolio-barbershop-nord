@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Барбершоп Норд — мужские стрижки и бритьё</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="#" class="logo">NORD<span>·</span>BARBERS</a>
+    <nav>
+      <a href="#services">Услуги</a>
+      <a href="#about">О нас</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a href="#contact" class="btn btn-ghost">Записаться</a>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="hero-bg" src="assets/img-01-photo-1503951914875-452162b0f3f1.jpg" alt="" />
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <p class="hero-eyebrow">— Мужской стиль с характером —</p>
+    <h1>Стрижка, борода, бритьё.<br/>Без лишних слов.</h1>
+    <p class="hero-sub">Классические и современные стрижки. Уход за бородой опасной бритвой. Удобная онлайн-запись.</p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn btn-primary">Записаться онлайн</a>
+      <a href="#services" class="btn btn-link">Посмотреть услуги →</a>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section section-dark">
+  <div class="container">
+    <h2 class="section-title">Услуги</h2>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>Мужская стрижка</h3>
+        <p>Классическая или модельная стрижка с укладкой и подбором формы под лицо.</p>
+        <span class="price">от 1 500 ₽</span>
+      </div>
+      <div class="card">
+        <h3>Стрижка бороды</h3>
+        <p>Моделирование контура, оформление линий, горячий уход и финиш маслом.</p>
+        <span class="price">от 900 ₽</span>
+      </div>
+      <div class="card">
+        <h3>Королевское бритьё</h3>
+        <p>Опасная бритва, горячее полотенце, после-бритвенный ритуал.</p>
+        <span class="price">от 1 800 ₽</span>
+      </div>
+      <div class="card">
+        <h3>Стрижка + борода</h3>
+        <p>Полный комплекс: стрижка, оформление бороды, укладка.</p>
+        <span class="price">от 2 200 ₽</span>
+      </div>
+      <div class="card">
+        <h3>Детская стрижка</h3>
+        <p>Аккуратная стрижка для мальчиков. Спокойная атмосфера, без спешки.</p>
+        <span class="price">от 1 000 ₽</span>
+      </div>
+      <div class="card">
+        <h3>Камуфляж седины</h3>
+        <p>Тонирование волос и бороды профессиональными красителями.</p>
+        <span class="price">от 1 200 ₽</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container split">
+    <div class="split-text">
+      <h2 class="section-title">Атмосфера, в которую хочется возвращаться</h2>
+      <p>Мы делаем барбершоп местом, где можно отдохнуть от суеты. Кожаные кресла, аромат сандала, кофе и музыка — пока мастер работает над вашим образом.</p>
+      <ul class="feat-list">
+        <li>Удобная онлайн-запись и напоминания</li>
+        <li>Только профессиональная косметика</li>
+        <li>Чистые инструменты и строгая стерилизация</li>
+        <li>Прозрачные цены без надбавок</li>
+      </ul>
+    </div>
+    <div class="split-img">
+      <img src="assets/img-02-photo-1622286342621-4bd786c2447c.jpg" alt="Атмосфера барбершопа" />
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section section-dark">
+  <div class="container split">
+    <div class="split-text">
+      <h2 class="section-title">Запишитесь на удобное время</h2>
+      <p class="muted">Оставьте контакты — мы свяжемся и подберём время.</p>
+      <form action="#" method="post" class="form">
+        <label>Как к вам обращаться<input type="text" name="name" required /></label>
+        <label>Телефон<input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required /></label>
+        <label>Услуга
+          <select name="service">
+            <option>Мужская стрижка</option>
+            <option>Стрижка бороды</option>
+            <option>Королевское бритьё</option>
+            <option>Стрижка + борода</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-primary">Отправить заявку</button>
+      </form>
+    </div>
+    <div class="split-text">
+      <h3 class="contact-h">Где нас найти</h3>
+      <p class="contact-line"><strong>Адрес:</strong> г. Москва, ул. Примерная, 1</p>
+      <p class="contact-line"><strong>Телефон:</strong> +7 (000) 000-00-00</p>
+      <p class="contact-line"><strong>Почта:</strong> hello@example.com</p>
+      <p class="contact-line"><strong>Часы работы:</strong> ежедневно, 10:00–22:00</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© Барбершоп Норд. Демо-проект для портфолио.</span>
+    <span class="muted">Учебный макет, не действующий бизнес.</span>
+  </div>
+</footer>
+</body>
+</html>
